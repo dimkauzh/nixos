@@ -12,8 +12,20 @@
     ./hardware/hardware.nix
   ];
 
-  security.pam.services.ly.fprintAuth = false;
-  security.pam.services.login.fprintAuth = true;
+  security.pam.services = {
+    ly = {
+      fprintAuth = false;
+      useDefaultRules = lib.mkForce true;
+      enableGnomeKeyring = true;
+      rules = {
+        auth.login.enable = false;
+        account.login.enable = false;
+        password.login.enable = false;
+        session.login.enable = false;
+      };
+    };
+    login.fprintAuth = true;
+  };
 
   networking = {
     hostName = lib.mkForce "zephyrwork";

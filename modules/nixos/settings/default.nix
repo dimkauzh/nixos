@@ -1,5 +1,6 @@
 {
   imports = [
+    ./ai.nix
     ./connectivity.nix
     ./console.nix
     ./nixos.nix

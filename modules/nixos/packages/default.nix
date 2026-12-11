@@ -4,7 +4,7 @@
   nixpkgs.overlays = [
     inputs.niri.overlays.niri
     inputs.nix-cachyos-kernel.overlays.pinned
-    inputs.floorp.overlays.default
+    (import ./floorp-overlay.nix { inherit inputs; })
 
     (final: prev: {
       gruvbox-wallpapers = import ./wallpapers.nix { pkgs = final; };
@@ -12,12 +12,12 @@
       tartarus = import ./tartarus.nix { pkgs = final; };
       trigger-unstable = import ./trigger-unstable.nix { pkgs = final; };
       extract-xiso = import ./extract-xiso.nix { pkgs = final; };
+      nfsu2desktop = import ./nfsu2desktop.nix { pkgs = final; };
 
-      fuckingnode = inputs.fuckingnode.packages."${final.system}".default;
+      fuckingnode = inputs.fuckingnode.packages."${final.stdenv.hostPlatform.system}".default;
       kopuz = inputs.kopuz.packages.${final.stdenv.hostPlatform.system}.default;
 
-      neovim = inputs.nvim-config.packages.${final.system}.default;
-      flameshot = prev.flameshot.override { enableWlrSupport = true; };
+      neovim = inputs.nvim-config.packages.${final.stdenv.hostPlatform.system}.default;
       polybar = prev.polybar.override {
         pulseSupport = true;
         i3Support = true;

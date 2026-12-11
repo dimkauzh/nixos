@@ -23,15 +23,14 @@
     flatpak.enable = true;
 
     # Started to give me issues
-    scx = {
+    scx-loader = {
       enable = true;
-      scheduler = "scx_rusty";
+      config.default_sched = "scx_rusty";
     };
   };
 
   boot = {
     kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
-    initrd.verbose = false;
     consoleLogLevel = 3;
 
     supportedFilesystems = [

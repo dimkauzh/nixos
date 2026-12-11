@@ -9,11 +9,12 @@
   programs.rofi = {
     enable = true;
     package = pkgs.rofi;
-    font = "Noto Sans 14";
-    terminal = "${lib.getExe pkgs.kitty}";
     theme = ../assets/rofi/gruvbox-material.rasi;
 
-    extraConfig = {
+    settings = {
+      modi = "drun,run,window";
+      font = "Noto Sans 14";
+      terminal = "${lib.getExe pkgs.kitty}";
       show-icons = false;
       icon-theme = "Gruvbox-Plus-Dark";
 

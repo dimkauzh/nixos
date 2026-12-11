@@ -52,9 +52,6 @@
       buffer_font_family = "ComicShannsMono Nerd Font";
       buffer_font_size = 18.0;
 
-      agent.enabled = false;
-      copilot.button = false;
-
       languages = {
         Markdown.show_edit_predictions = false;
         Python.show_edit_predictions = true;

@@ -7,15 +7,6 @@
   custom.hwmon = "/sys/class/thermal/thermal_zone3/temp";
   home = {
     file = {
-      "games/0ad/run.sh" = {
-        enable = true;
-        text = ''
-          #!/bin/bash
-          ${pkgs.zeroad}/bin/0ad
-        '';
-        executable = true;
-      };
-
       "games/doom/run.sh" = {
         enable = true;
         text = ''

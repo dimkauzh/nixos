@@ -39,6 +39,7 @@
     gimp
     zbar
     loupe
+    kopuz
     shotcut
     obs-studio
     rawtherapee
@@ -51,6 +52,7 @@
     steam
     joystickwake
     prismlauncher
+    nfsu2desktop
     unstable.winetricks
     unstable.wineWow64Packages.stagingFull
 

@@ -39,7 +39,7 @@
     android-tools
 
     # 3D Printing
-    orca-slicer
+    unstable.orca-slicer
 
     # Programming
     go
@@ -76,15 +76,15 @@
     # Media
     zbar
     weasis
-    ffmpeg
     blender
     wifi-qr
     audacity
+    ffmpeg-full
     caffeine-ng
     libresprite
     ns-usbloader
-    google-chrome
     rockbox-utility
+    ungoogled-chromium
 
     # Pictures / Video
     vlc
@@ -103,12 +103,12 @@
     # unstable.davinci-resolve
 
     # Games
-    zeroad
     luanti
     yquake2
     ioquake3
     gamemode
     supertuxkart
+    nfsu2desktop
     prismlauncher
     extremetuxracer
     trigger-unstable

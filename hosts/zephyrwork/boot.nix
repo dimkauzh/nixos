@@ -46,6 +46,8 @@
       "amdgpu.dcdebugmask=0x10"
       "amdgpu.gpu_recovery=1"
       "amdgpu.noretry=0"
+      "amdgpu.gttsize=12288"
+      "ttm.pages_limit=3145728"
     ];
   };
 }

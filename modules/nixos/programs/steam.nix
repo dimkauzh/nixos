@@ -7,8 +7,8 @@
       enable = true;
       protontricks.enable = true;
       extraCompatPackages = with pkgs; [
-        proton-cachyos
-        proton-ge-custom
+        proton-cachyos-bin_edge
+        proton-ge-bin_edge
       ];
     };
   };
