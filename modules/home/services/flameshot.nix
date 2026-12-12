@@ -6,7 +6,6 @@
 
     settings = {
       General = {
-        useGrimAdapter = true;
         disabledTrayIcon = true;
         showStartupLaunchMessage = false;
       };

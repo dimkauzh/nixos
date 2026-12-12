@@ -15,14 +15,16 @@
   security.pam.services = {
     ly = {
       fprintAuth = false;
-      useDefaultRules = lib.mkForce true;
-      enableGnomeKeyring = true;
       rules = {
-        auth.login.enable = false;
-        account.login.enable = false;
-        password.login.enable = false;
-        session.login.enable = false;
+        auth.login.modulePath = lib.mkForce "ly-login";
+        account.login.modulePath = lib.mkForce "ly-login";
+        password.login.modulePath = lib.mkForce "ly-login";
+        session.login.modulePath = lib.mkForce "ly-login";
       };
+    };
+    ly-login = {
+      fprintAuth = false;
+      enableGnomeKeyring = true;
     };
     login.fprintAuth = true;
   };
@@ -31,6 +33,10 @@
     hostName = lib.mkForce "zephyrwork";
     networkmanager.wifi.powersave = false;
   };
+
+  systemd.tmpfiles.rules = [
+    "w /sys/power/image_size - - - - 3221225472"
+  ];
 
   services = {
     teamviewer = {

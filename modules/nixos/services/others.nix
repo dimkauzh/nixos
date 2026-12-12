@@ -1,7 +1,14 @@
+{ pkgs, ... }:
+
 {
   services = {
     devmon.enable = true;
-    gvfs.enable = true;
+    gvfs = {
+      enable = true;
+      package = pkgs.gnome.gvfs.overrideAttrs (oldAttrs: {
+        mesonFlags = (oldAttrs.mesonFlags or [ ]) ++ [ "-Dafp=true" ];
+      });
+    };
     udisks2.enable = true;
 
     libinput.enable = true;
