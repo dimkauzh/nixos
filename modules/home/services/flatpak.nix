@@ -15,6 +15,7 @@
       "com.vixalien.sticky"
       "org.vinegarhq.Sober"
       "io.github.jonmagon.kdiskmark"
+      "io.github.astralvixen.geforce-infinity"
 
       # Flatpak files
       rec {
