@@ -25,6 +25,7 @@
     ly-login = {
       fprintAuth = false;
       enableGnomeKeyring = true;
+      startSession = true;
     };
     login.fprintAuth = true;
   };

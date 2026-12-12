@@ -1,7 +1,6 @@
 {
   imports = [
     ./batsignal.nix
-    ./caffeine.nix
     ./cliphist.nix
     ./dconf.nix
     ./dunst.nix

@@ -34,7 +34,6 @@ let
     "swaybg"
     "swayidle"
     "joystickwake"
-    "caffeine"
     "batsignal"
     "xss-lock"
     "blueman-applet"

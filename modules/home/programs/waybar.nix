@@ -90,6 +90,7 @@
 
         tray = {
           icon-size = 22;
+          show-passive-items = true;
           spacing = 10;
         };
 
