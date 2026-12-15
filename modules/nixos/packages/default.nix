@@ -13,6 +13,7 @@
       trigger-unstable = import ./trigger-unstable.nix { pkgs = final; };
       extract-xiso = import ./extract-xiso.nix { pkgs = final; };
       nfsu2desktop = import ./nfsu2desktop.nix { pkgs = final; };
+      safe-exam-browser = import ./safe-exam-browser.nix { pkgs = final; };
 
       fuckingnode = inputs.fuckingnode.packages."${final.stdenv.hostPlatform.system}".default;
       kopuz = inputs.kopuz.packages.${final.stdenv.hostPlatform.system}.default;

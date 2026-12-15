@@ -131,6 +131,7 @@
 
     # Office
     libreoffice
+    safe-exam-browser
 
     # Terminal
     zsh

@@ -55,6 +55,11 @@
         "x-scheme-handler/https" = [ "floorp.desktop" ];
         "x-scheme-handler/about" = [ "floorp.desktop" ];
         "x-scheme-handler/unknown" = [ "floorp.desktop" ];
+
+        # Safe Exam Browser configuration files and links
+        "application/x-seb" = [ "safe-exam-browser.desktop" ];
+        "x-scheme-handler/seb" = [ "safe-exam-browser.desktop" ];
+        "x-scheme-handler/sebs" = [ "safe-exam-browser.desktop" ];
       };
     };
 
