@@ -4,7 +4,7 @@
   nixpkgs.overlays = [
     inputs.niri.overlays.niri
     inputs.nix-cachyos-kernel.overlays.pinned
-    (import ./floorp-overlay.nix { inherit inputs; })
+    inputs.floorp.overlays.default
 
     (final: prev: {
       gruvbox-wallpapers = import ./wallpapers.nix { pkgs = final; };

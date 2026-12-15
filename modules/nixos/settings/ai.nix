@@ -27,9 +27,6 @@
     package = unstable.opencode;
 
     settings = {
-      plugin = [
-        "opencode-github-copilot-auto-model"
-      ];
       provider = {
         ollama = {
           npm = "@ai-sdk/openai-compatible";
@@ -41,10 +38,6 @@
             chunkTimeout = false;
           };
           models = {
-            "github-copilot/auto" = {
-              name = "Copilot Auto";
-              tools = true;
-            };
             "qwen3.5:0.8b" = {
               name = "Qwen 3.5 0.8B";
               tools = true;

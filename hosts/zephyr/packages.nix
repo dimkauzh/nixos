@@ -29,7 +29,6 @@
     vesktop
     ente-auth
     proton-vpn
-    floorp-bin
     github-desktop
     element-desktop
     unstable.zapzap
